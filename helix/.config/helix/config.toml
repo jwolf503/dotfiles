@@ -10,7 +10,7 @@ completion-replace = true
 bufferline = "always"
 color-modes = true
 popup-border = "all"
-clipboard-provider = "wayland"
+clipboard-provider = "x-clip" #"wayland"
 end-of-line-diagnostics = "hint"
 rulers = [120]
 

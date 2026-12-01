@@ -27,8 +27,8 @@ zinit snippet OMZP::archlinux
 zinit snippet OMZP::command-not-found
 
 # Load completions
-autoload -U compinit promptinit && compinit
-promptinit; prompt gentoo
+autoload -U compinit  && compinit
+
 
 # Open buffer line in editor
 export EDITOR=hx
@@ -100,7 +100,7 @@ eval "$(zoxide init --cmd cd zsh)"
 
 # Extras
 #nitch++
-fastfetch
+#fastfetch
 export PATH="$PATH:/home/jay/.cargo/bin:/home/jay/.local/bin:/usr/local/bin"
 [ -f "/home/jay/.ghcup/env" ] && . "/home/jay/.ghcup/env" # ghcup-env
 
